@@ -1,0 +1,7 @@
+{
+  "name": "YMIT Student Portal",
+  "description": "A modern, responsive student portal for YMIT (Yahya Mass IT Training) to manage courses, assignments, progress, billing, and more. It features a sleek dark/light theme and a comprehensive dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
